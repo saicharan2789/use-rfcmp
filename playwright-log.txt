@@ -1,0 +1,68 @@
+{"level":30,"time":"2026-04-22T15:50:29.231Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Listening on 127.0.0.1:50663"}
+{"level":30,"time":"2026-04-22T15:50:29.721Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-04-22T15:50:29.999Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Adding browser to stack: chromium, version: 147.0.7727.15"}
+{"level":30,"time":"2026-04-22T15:50:30.000Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-04-22T15:50:30.000Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-04-22T15:50:30.006Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-04-22T15:50:30.006Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-04-22T15:50:30.007Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@08b48619d1f51f069e00845e2187ea8b\"},\"name\":\"chromium\",\"id\":\"browser=6b06a8c8-d14b-43d8-ac50-e7fbdcd9cd44\",\"headless\":false}"}
+{"level":30,"time":"2026-04-22T15:50:30.007Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Trace file: "}
+{"level":30,"time":"2026-04-22T15:50:30.018Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Setting default timeout for context context=7182b9f6-a794-494c-b7c6-ed19e7621c46 to 10000"}
+{"level":30,"time":"2026-04-22T15:50:30.018Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Changed active context: context=7182b9f6-a794-494c-b7c6-ed19e7621c46"}
+{"level":30,"time":"2026-04-22T15:50:30.018Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method newContext"}
+{"level":30,"time":"2026-04-22T15:50:30.025Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-04-22T15:50:30.025Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"currentBrowser: {\"_contextStack\":[{\"id\":\"context=7182b9f6-a794-494c-b7c6-ed19e7621c46\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@d5b7bb8e0aab3a77e97707b34afc84a0\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@08b48619d1f51f069e00845e2187ea8b\"},\"name\":\"chromium\",\"id\":\"browser=6b06a8c8-d14b-43d8-ac50-e7fbdcd9cd44\",\"headless\":false}"}
+{"level":30,"time":"2026-04-22T15:50:30.199Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Video path: undefined"}
+{"level":30,"time":"2026-04-22T15:50:30.199Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Changed active page"}
+{"level":30,"time":"2026-04-22T15:50:30.887Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method newPage"}
+{"level":30,"time":"2026-04-22T15:50:30.896Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-22T15:50:30.896Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Strict mode is enabled, find Locator with id=user-name in page."}
+{"level":30,"time":"2026-04-22T15:50:30.938Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-22T15:50:30.942Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-04-22T15:50:30.942Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":30,"time":"2026-04-22T15:50:30.958Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method fillText"}
+{"level":30,"time":"2026-04-22T15:50:30.962Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method click"}
+{"level":30,"time":"2026-04-22T15:50:30.962Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Strict mode is enabled, find Locator with id=login-button in page."}
+{"level":30,"time":"2026-04-22T15:50:31.047Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method click"}
+{"level":30,"time":"2026-04-22T15:50:31.051Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method click"}
+{"level":30,"time":"2026-04-22T15:50:31.051Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Strict mode is enabled, find Locator with id=add-to-cart-sauce-labs-backpack in page."}
+{"level":30,"time":"2026-04-22T15:50:31.100Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method click"}
+{"level":30,"time":"2026-04-22T15:50:31.105Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method getText"}
+{"level":30,"time":"2026-04-22T15:50:31.105Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Strict mode is enabled, find Locator with .shopping_cart_badge in page."}
+{"level":30,"time":"2026-04-22T15:50:31.147Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Retrieved text for element .shopping_cart_badge containing 1"}
+{"level":30,"time":"2026-04-22T15:50:31.147Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method getText"}
+{"level":30,"time":"2026-04-22T15:50:31.155Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2026-04-22T15:50:31.165Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Removed page=eecf8e03-3694-409e-b374-591917cc2fd3 from context=7182b9f6-a794-494c-b7c6-ed19e7621c46 page stack"}
+{"level":30,"time":"2026-04-22T15:50:31.382Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\index.js:8777:13)
+    at PlaywrightServer.getActiveBrowser (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\index.js:9689:52)
+    at PlaywrightServer.setTimeout (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\index.js:9887:56)
+    at Object.onReceiveHalfClose (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2026-04-22T15:50:31.390Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-22T15:50:31.390Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\index.js:8777:13)
+    at PlaywrightServer.getActiveBrowser (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\index.js:9689:52)
+    at PlaywrightServer.setTimeout (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\index.js:9887:56)
+    at Object.onReceiveHalfClose (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2026-04-22T15:50:31.395Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-22T15:50:31.395Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-04-22T15:50:31.458Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-04-22T15:50:31.458Z","pid":32696,"hostname":"HiveIT-Saicharan","msg":"End of node method closeAllBrowsers"}

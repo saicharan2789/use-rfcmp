@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.10.11 on win32)" generated="2026-04-22T16:50:28.380141" rpa="false" schemaversion="5">
+<suite id="s1" name="Saucedemo Cart" source="C:\Users\SaicharanMuthyapwar\use-rfcmp\saucedemo_cart.robot">
+<test id="s1-t1" name="SauceDemo Login Add Item And Verify Cart Badge" line="5">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-04-22T16:50:28.634255" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\SaicharanMuthyapwar\\use-rfcmp\\browser\\traces\\temp\\28451891-5a27-4c01-aecc-89fdba2e58b3"}</msg>
+<msg time="2026-04-22T16:50:28.664921" level="INFO">Starting Browser process C:\Users\SaicharanMuthyapwar\use-rfcmp\.venv\lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:50663</msg>
+<msg time="2026-04-22T16:50:30.002510" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\SaicharanMuthyapwar\\use-rfcmp\\browser\\traces\\temp\\28451891-5a27-4c01-aecc-89fdba2e58b3"}</msg>
+<arg>chromium</arg>
+<arg>headless=false</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-04-22T16:50:28.634255" elapsed="1.368255"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-04-22T16:50:30.004510" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-04-22T16:50:30.020480" level="INFO">Successfully created context. </msg>
+<msg time="2026-04-22T16:50:30.020480" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-04-22T16:50:30.003512" elapsed="0.016968"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-04-22T16:50:30.889820" level="INFO">Successfully initialized new page object and opened url: https://saucedemo.com</msg>
+<arg>https://saucedemo.com</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-04-22T16:50:30.021476" elapsed="0.869341"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-22T16:50:30.892816" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-22T16:50:30.891820" elapsed="0.048289"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-04-22T16:50:30.941232" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-04-22T16:50:30.940109" elapsed="0.019774"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-04-22T16:50:30.961905" level="INFO">Clicks the element 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-22T16:50:30.960908" elapsed="0.088221"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-04-22T16:50:31.050144" level="INFO">Clicks the element 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id=add-to-cart-sauce-labs-backpack</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-22T16:50:31.049129" elapsed="0.052673"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-04-22T16:50:31.149058" level="INFO">Text: '1'</msg>
+<msg time="2026-04-22T16:50:31.149058" level="INFO">${CART_BADGE} = 1</msg>
+<var>${CART_BADGE}</var>
+<arg>.shopping_cart_badge</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-04-22T16:50:31.102801" elapsed="0.046257"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${CART_BADGE}</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-04-22T16:50:31.149058" elapsed="0.002454"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-04-22T16:50:31.383203" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-04-22T16:50:31.152134" elapsed="0.231069"/>
+</kw>
+<status status="PASS" start="2026-04-22T16:50:28.633091" elapsed="2.750112"/>
+</test>
+<status status="PASS" start="2026-04-22T16:50:28.382309" elapsed="3.010464"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Saucedemo Cart" id="s1" pass="1" fail="0" skip="0">Saucedemo Cart</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
